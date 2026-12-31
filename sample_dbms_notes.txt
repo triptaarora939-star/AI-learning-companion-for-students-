@@ -1,0 +1,17 @@
+DBMS STUDY NOTES – SAMPLE MATERIAL
+
+Database Management System (DBMS)
+A database is an organized collection of related data. A Database Management System (DBMS) is software that helps users create, store, retrieve and manage data.
+
+Database keys
+A primary key uniquely identifies each row in a table. Primary key values must be unique and cannot be NULL.
+A foreign key is a field (or group of fields) that refers to a key in another table. Foreign keys help establish relationships between tables.
+
+Normalization
+Normalization is the process of organizing tables to reduce unnecessary data duplication and avoid insertion, update and deletion anomalies.
+First Normal Form (1NF) requires each field to contain an atomic (indivisible) value and each record to be identifiable.
+Second Normal Form (2NF) requires the table to be in 1NF and each non-key attribute to depend on the whole candidate key, not just part of a composite key.
+Third Normal Form (3NF) requires the table to be in 2NF and non-key attributes not to depend transitively on candidate keys.
+
+SQL basics
+SQL stands for Structured Query Language. SELECT retrieves data. INSERT INTO adds rows. UPDATE changes existing rows. DELETE removes rows. WHERE filters rows based on a condition.
